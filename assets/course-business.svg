@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071D3A"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g4)"/>
+  <circle cx="520" cy="80" r="120" fill="#FACC15" opacity="0.2"/>
+
+  <!-- Global Strategy Globe -->
+  <circle cx="215" cy="180" r="108" fill="#123E75" stroke="#60A5FA" stroke-width="3"/>
+  <ellipse cx="215" cy="180" rx="52" ry="108" stroke="#93C5FD" stroke-width="2"/>
+  <path d="M107 180 H323 M124 132 H306 M124 228 H306" stroke="#93C5FD" stroke-width="2"/>
+  <circle cx="254" cy="136" r="10" fill="#FACC15"/>
+  <circle cx="176" cy="216" r="8" fill="#FACC15"/>
+
+  <!-- Executive Milestone Card -->
+  <rect x="336" y="76" width="236" height="208" rx="18" fill="#FFFFFF"/>
+  <rect x="364" y="106" width="120" height="12" rx="6" fill="#0B2E59"/>
+  <rect x="364" y="138" width="180" height="36" rx="10" fill="#EFF6FF"/>
+  <rect x="380" y="151" width="90" height="10" rx="5" fill="#1A56DB"/>
+  <rect x="502" y="147" width="28" height="18" rx="6" fill="#FACC15"/>
+  <rect x="364" y="188" width="180" height="36" rx="10" fill="#FEFCE8" stroke="#FDE047"/>
+  <rect x="380" y="201" width="110" height="10" rx="5" fill="#0B2E59"/>
+  <rect x="364" y="242" width="136" height="10" rx="5" fill="#94A3B8"/>
+</svg>

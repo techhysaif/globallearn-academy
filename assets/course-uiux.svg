@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#123E75"/>
+      <stop offset="100%" stop-color="#1A56DB"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g3)"/>
+  <circle cx="110" cy="70" r="105" fill="#FACC15" opacity="0.18"/>
+
+  <!-- UI Canvas Cards -->
+  <rect x="78" y="58" width="275" height="244" rx="16" fill="#FFFFFF"/>
+  <rect x="102" y="84" width="227" height="88" rx="12" fill="#EFF6FF"/>
+  <circle cx="144" cy="128" r="24" fill="#1A56DB"/>
+  <rect x="182" y="112" width="120" height="11" rx="5.5" fill="#0B2E59"/>
+  <rect x="182" y="132" width="85" height="8" rx="4" fill="#64748B"/>
+  <rect x="102" y="190" width="106" height="88" rx="12" fill="#FEFCE8" stroke="#FACC15" stroke-width="2"/>
+  <rect x="223" y="190" width="106" height="88" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+
+  <!-- Color Swatches Card -->
+  <rect x="380" y="92" width="184" height="196" rx="16" fill="#FFFFFF"/>
+  <rect x="404" y="116" width="84" height="10" rx="5" fill="#0B2E59"/>
+  <rect x="404" y="144" width="40" height="40" rx="10" fill="#0B2E59"/>
+  <rect x="452" y="144" width="40" height="40" rx="10" fill="#1A56DB"/>
+  <rect x="500" y="144" width="40" height="40" rx="10" fill="#FACC15"/>
+  <rect x="404" y="206" width="136" height="14" rx="7" fill="#E2E8F0"/>
+  <rect x="404" y="232" width="106" height="26" rx="8" fill="#FACC15"/>
+</svg>

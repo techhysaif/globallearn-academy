@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071D3A"/>
+      <stop offset="55%" stop-color="#0B2E59"/>
+      <stop offset="100%" stop-color="#1A56DB"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#EAB308"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#041126" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="520" rx="24" fill="url(#bg)"/>
+  <circle cx="690" cy="85" r="140" fill="#FACC15" opacity="0.16"/>
+  <circle cx="110" cy="445" r="160" fill="#60A5FA" opacity="0.14"/>
+
+  <!-- Subtle architectural grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 100 H800 M0 200 H800 M0 300 H800 M0 400 H800"/>
+    <path d="M160 0 V520 M320 0 V520 M480 0 V520 M640 0 V520"/>
+  </g>
+
+  <!-- Main Laptop / Study Portal Frame -->
+  <g filter="url(#shadow)">
+    <rect x="95" y="75" width="490" height="330" rx="18" fill="#FFFFFF"/>
+    <rect x="95" y="75" width="490" height="46" rx="18" fill="#F1F5F9"/>
+    <rect x="95" y="105" width="490" height="16" fill="#F1F5F9"/>
+    <circle cx="122" cy="98" r="6" fill="#FACC15"/>
+    <circle cx="142" cy="98" r="6" fill="#2563EB"/>
+    <circle cx="162" cy="98" r="6" fill="#CBD5E1"/>
+
+    <!-- Video stage inside portal -->
+    <rect x="120" y="140" width="285" height="175" rx="12" fill="#0B2E59"/>
+    <circle cx="262" cy="222" r="30" fill="url(#gold)"/>
+    <polygon points="254,209 278,222 254,235" fill="#071D3A"/>
+    <rect x="140" y="286" width="245" height="7" rx="3.5" fill="#1E3A8A"/>
+    <rect x="140" y="286" width="150" height="7" rx="3.5" fill="#FACC15"/>
+
+    <!-- Right module checklist -->
+    <rect x="422" y="140" width="140" height="50" rx="10" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <circle cx="442" cy="165" r="10" fill="#16A34A"/>
+    <path d="M437 165 l3.5 3.5 l6.5 -7" stroke="#FFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="462" y="155" width="82" height="7" rx="3.5" fill="#0B2E59"/>
+    <rect x="462" y="168" width="56" height="6" rx="3" fill="#64748B"/>
+
+    <rect x="422" y="202" width="140" height="50" rx="10" fill="#FEFCE8" stroke="#FDE047"/>
+    <circle cx="442" cy="227" r="10" fill="#FACC15"/>
+    <rect x="462" y="217" width="82" height="7" rx="3.5" fill="#0B2E59"/>
+    <rect x="462" y="230" width="66" height="6" rx="3" fill="#64748B"/>
+
+    <rect x="422" y="264" width="140" height="50" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <circle cx="442" cy="289" r="10" fill="#E2E8F0"/>
+    <rect x="462" y="279" width="76" height="7" rx="3.5" fill="#334155"/>
+    <rect x="462" y="292" width="48" height="6" rx="3" fill="#94A3B8"/>
+
+    <!-- Bottom progress bar -->
+    <rect x="120" y="335" width="442" height="44" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <rect x="138" y="352" width="160" height="10" rx="5" fill="#1A56DB"/>
+    <rect x="470" y="345" width="76" height="24" rx="6" fill="url(#gold)"/>
+  </g>
+
+  <!-- Floating Student / Graduate Avatar Card -->
+  <g filter="url(#shadow)">
+    <rect x="520" y="280" width="215" height="168" rx="18" fill="#FFFFFF"/>
+    <circle cx="628" cy="340" r="34" fill="#EFF6FF" stroke="#FACC15" stroke-width="4"/>
+    <!-- Stylized learner silhouette -->
+    <circle cx="628" cy="332" r="12" fill="#0B2E59"/>
+    <path d="M604 364 c5 -14 43 -14 48 0" fill="#1A56DB"/>
+    <rect x="556" y="388" width="144" height="10" rx="5" fill="#0B2E59"/>
+    <rect x="576" y="408" width="104" height="8" rx="4" fill="#64748B"/>
+    <rect x="568" y="424" width="120" height="10" rx="5" fill="#FACC15" opacity="0.45"/>
+  </g>
+
+  <!-- Floating Certificate Badge -->
+  <g filter="url(#shadow)">
+    <rect x="545" y="48" width="185" height="78" rx="14" fill="#FFFFFF"/>
+    <circle cx="582" cy="87" r="20" fill="url(#gold)"/>
+    <path d="M575 87 l5 5 l10 -10" stroke="#071D3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="614" y="72" width="96" height="9" rx="4.5" fill="#0B2E59"/>
+    <rect x="614" y="90" width="70" height="7" rx="3.5" fill="#1A56DB"/>
+  </g>
+</svg>

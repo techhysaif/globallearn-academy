@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B2E59"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g2)"/>
+  <circle cx="530" cy="290" r="130" fill="#FACC15" opacity="0.16"/>
+
+  <!-- Code Editor Panel -->
+  <rect x="68" y="54" width="320" height="252" rx="16" fill="#071D3A" stroke="#3B82F6" stroke-opacity="0.4"/>
+  <circle cx="96" cy="80" r="6" fill="#FACC15"/>
+  <circle cx="116" cy="80" r="6" fill="#60A5FA"/>
+  <circle cx="136" cy="80" r="6" fill="#FFFFFF" opacity="0.5"/>
+  <rect x="94" y="112" width="140" height="10" rx="5" fill="#FACC15"/>
+  <rect x="114" y="136" width="210" height="10" rx="5" fill="#93C5FD"/>
+  <rect x="114" y="160" width="170" height="10" rx="5" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="94" y="194" width="120" height="10" rx="5" fill="#60A5FA"/>
+  <rect x="114" y="218" width="230" height="10" rx="5" fill="#FDE047"/>
+  <rect x="114" y="242" width="150" height="10" rx="5" fill="#FFFFFF" opacity="0.7"/>
+
+  <!-- Data Curve Card -->
+  <rect x="348" y="96" width="224" height="186" rx="16" fill="#FFFFFF"/>
+  <rect x="372" y="120" width="110" height="10" rx="5" fill="#0B2E59"/>
+  <path d="M372 242 C412 240, 424 176, 464 186 C496 194, 514 148, 548 142" stroke="#1A56DB" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="464" cy="186" r="7" fill="#FACC15" stroke="#0B2E59" stroke-width="3"/>
+  <circle cx="548" cy="142" r="7" fill="#FACC15" stroke="#0B2E59" stroke-width="3"/>
+  <rect x="372" y="256" width="176" height="8" rx="4" fill="#E2E8F0"/>
+</svg>
